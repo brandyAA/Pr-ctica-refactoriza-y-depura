@@ -1,0 +1,30 @@
+{
+    "python.org": {
+        "ip": "151.101.128.223",
+        "puertos": {
+            "80": "ABIERTO",
+            "443": "ABIERTO"
+        }
+    },
+    "github.com": {
+        "ip": "140.82.112.4",
+        "puertos": {
+            "80": "ABIERTO",
+            "443": "ABIERTO",
+            "22": "ABIERTO"
+        }
+    },
+    "google.com": {
+        "ip": "142.250.176.78",
+        "puertos": {
+            "443": "ABIERTO"
+        }
+    },
+    "localhost": {
+        "ip": "127.0.0.1",
+        "puertos": {
+            "8080": "ABIERTO",
+            "3306": "ABIERTO"
+        }
+    }
+}

@@ -1,0 +1,23 @@
+=== REPORTE DE INFRAESTRUCTURA PYSENTINEL ===
+Fecha: 2026-06-29 19:31:40.041274
+
+HOST: python.org
+IP: 151.101.128.223
+  - Puerto 80: ABIERTO
+  - Puerto 443: ABIERTO
+
+HOST: github.com
+IP: 140.82.112.4
+  - Puerto 80: ABIERTO
+  - Puerto 443: ABIERTO
+  - Puerto 22: ABIERTO
+
+HOST: google.com
+IP: 142.250.176.78
+  - Puerto 443: ABIERTO
+
+HOST: localhost
+IP: 127.0.0.1
+  - Puerto 8080: ABIERTO
+  - Puerto 3306: ABIERTO
+
