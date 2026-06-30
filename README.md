@@ -12,7 +12,7 @@ Posteriormente, se analizó la estructura del proyecto, identificando la respons
 - `network.py`
 - `reports.py`
 - `logger.py`
-- `data.py`<img width="1625" height="1183" alt="Captura de pantalla 2026-06-29 193401" src="https://github.com/user-attachments/assets/d2434770-e3ea-4d18-8726-00c5564c84f2" />
+- `data.py`
 
 
 Además, se estudió el flujo de información entre ellos para facilitar el proceso de auditoría y refactorización.
@@ -108,7 +108,11 @@ Se verificó el correcto funcionamiento de:
 
 El comportamiento observado fue equivalente al de la versión original del proyecto.
 
----
+<img width="1625" height="1183" alt="Captura de pantalla 2026-06-29 193401" src="https://github.com/user-attachments/assets/94e60c64-7ca8-435c-8198-59b79435c3b8" />
+
+<img width="1176" height="1147" alt="Captura de pantalla 2026-06-29 193407" src="https://github.com/user-attachments/assets/f0e0c179-ff6b-4d63-b9b0-1eea9d68b42c" />
+
+
 
 ## 📌 Conclusión
 
